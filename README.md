@@ -1,32 +1,33 @@
 # 🛡️ File Integrity Checker
 
-> A Python-based File Integrity Monitoring (FIM) tool that uses **SHA-256 hashing** to detect unauthorized modifications to files.
+> A Python-based **File Integrity Monitoring (FIM)** tool that uses **SHA-256 hashing** to detect unauthorized modifications in files by comparing their current hash values with a stored baseline.
 
 ![Language](https://img.shields.io/badge/Language-Python-blue)
 ![Field](https://img.shields.io/badge/Field-Cybersecurity-red)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+![Hashing](https://img.shields.io/badge/Hash-SHA--256-orange)
 
 ---
 
-# 📸 Screenshot
-
-> *(Replace this image with your own project screenshot.)*
+# 📸 Demo
 
 <p align="center">
   <img src="demo.png" width="900">
 </p>
 
+
 ---
 
 # ✨ Features
 
-- 🔒 SHA-256 File Hashing
-- 📂 Baseline Hash Storage
-- ⚡ Detects File Modifications
-- 📄 JSON-based Hash Database
+- 🔐 SHA-256 File Hashing
+- 📁 Monitor any folder
+- 📄 Store baseline hashes in JSON
+- 🔍 Detect file modifications
+- ⏰ Display scan timestamps
 - 🛡️ File Integrity Monitoring (FIM)
-- 🐍 Lightweight Python Implementation
+- ⚡ Lightweight & Fast
+- 🐍 Built with Python
 
 ---
 
@@ -36,6 +37,7 @@
 - hashlib
 - json
 - os
+- datetime
 
 ---
 
@@ -50,25 +52,51 @@ FILE-INTEGRITY-CHECKER/
 │
 ├── integrity_checker.py
 ├── file_hashes.json
-├── .gitignore
+├── demo.png
 ├── README.md
-└── demo.png
+└── .gitignore
 ```
 
 ---
 
-# 🚀 Installation
+# 🚀 How It Works
 
-Clone the repository
+### 1️⃣ Enter Folder Path
 
-```bash
-git clone https://github.com/YOUR_USERNAME/file-integrity-checker.git
+```
+test_folder
 ```
 
-Go to project folder
+### 2️⃣ Create Baseline
 
-```bash
-cd file-integrity-checker
+```
+Choice : 1
+```
+
+The application calculates SHA-256 hashes for all files and stores them inside
+
+```
+file_hashes.json
+```
+
+### 3️⃣ Check Integrity
+
+```
+Choice : 2
+```
+
+The application recalculates every file hash and compares it with the stored baseline.
+
+If hashes match
+
+```
+✅ No changes detected.
+```
+
+If hashes differ
+
+```
+⚠ File Modified!
 ```
 
 ---
@@ -83,26 +111,34 @@ python integrity_checker.py
 
 ---
 
-# 📋 Example Output
+# 📷 Sample Output
 
 ```text
-Scanning files...
+=========================================
+🛡️ File Integrity Checker
+=========================================
 
-✔ file1.txt → No changes detected
+Enter folder path to monitor:
+test_folder
 
-⚠ file2.txt → Modified
+1. Create Baseline
+2. Check Integrity
+3. Exit
 
-Scan Completed.
+Choice: 1
+
+Baseline created successfully.
+
+Choice: 2
+
+Checking Integrity...
+
+✔ file1.txt
+
+✔ file2.txt
+
+No changes detected.
 ```
-
----
-
-# 🔐 How It Works
-
-1. Calculates SHA-256 hash for every monitored file.
-2. Stores hashes inside `file_hashes.json`.
-3. Compares newly generated hashes with stored hashes.
-4. Reports modified files.
 
 ---
 
@@ -110,32 +146,34 @@ Scan Completed.
 
 - File Integrity Monitoring (FIM)
 - SHA-256 Hashing
+- Secure File Verification
 - Python Programming
 - JSON Handling
-- File Handling
 - Cybersecurity Fundamentals
 
 ---
 
-# 🎯 Real World Applications
+# 🌍 Real World Applications
 
 - Malware Detection
-- File Tampering Detection
-- System Monitoring
+- Digital Forensics
+- Blue Team Operations
+- SOC Monitoring
 - Incident Response
-- Security Auditing
+- System Auditing
+- Configuration Integrity
 
 ---
 
 # 🔮 Future Improvements
 
-- GUI Version
-- Recursive Folder Monitoring
-- Real-Time Monitoring
-- Email Alerts
-- Logging System
-- Multiple Hash Algorithms
-- Export Scan Reports
+- 📁 Recursive Folder Monitoring
+- 📧 Email Alerts
+- 📊 HTML Report Generation
+- 📄 PDF Report Export
+- 🖥️ GUI Version (Tkinter)
+- 🔄 Real-Time Monitoring
+- 📝 Logging System
 
 ---
 
@@ -145,8 +183,10 @@ Scan Completed.
 
 B.Sc. IT (Cyber Security)
 
+GitHub: https://github.com/Sourish2006
+
 ---
 
 # ⭐ Support
 
-If you like this project, don't forget to ⭐ this repository.
+If you found this project useful, consider giving it a ⭐ on GitHub.
